@@ -1,0 +1,18 @@
+{
+  "retrieved": "2026-10-30",
+  "files": [
+    {
+      "file": "G4NistMaterialBuilder.cc",
+      "sha256": "a1f8944dd63f4c9915c2205ee2ca5ec0ffade15ac0ca8afe38d53597c2671abc"
+    },
+    {
+      "file": "openmc_data.py",
+      "sha256": "a60427e0132f285acb001617d0d5aaf8492651004445bcd3a4eb05d0d80fe4e8"
+    },
+    {
+      "file": "mass.txt",
+      "sha256": "e8599c6d7f724fac91934e59f1b9de8fb8f63e820f4b39456b790665ed2a3307"
+    }
+  ],
+  "notes": "Only numeric composition/abundance/mass data included, no upstream algorithms. Geant4 v11.4.0; OpenMC develop snapshot. See licenses."
+}

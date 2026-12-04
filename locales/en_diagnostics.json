@@ -1,0 +1,299 @@
+{
+  "automatic_bounds.py": {
+    "自动范围尚未获得完整有限包围盒：": "Automatic bounds could not fully enclose these cells: ",
+    "。当前仅显示有限预览范围；范围内为空不表示原始栅元为空，可在采样范围中手动设置。": ". The viewport uses finite preview bounds. Cells with no geometry inside the preview may extend outside it. You can set the sampling bounds manually."
+  },
+  "adaptive_mesh.py": {
+    "全部子区域的保守 CSG 上界严格为负": "Every subregion has a strictly negative conservative CSG upper bound",
+    "关键薄层采样点超过预算，保留原均匀重建": "Critical thin-layer samples exceed the budget. Uniform reconstruction will be used.",
+    "特征网格未采样到内部": "The feature mesh found no interior samples",
+    "特征网格等值面为空": "The feature mesh has an empty isosurface",
+    "特征网格有开放边界": "The feature mesh has open boundaries",
+    "特征网格存在无法分离的非流形接触边，安全回退": "The feature mesh has nonmanifold contact edges that cannot be separated. Switching to the fallback method.",
+    "自适应暂不编译曲面 {0}，改用连续均匀网格": "The adaptive evaluator cannot compile surface {0}. Switching to a continuous uniform grid.",
+    "栅元补集循环": "Circular cell complement reference",
+    "薄层/曲率点数超过预算，回退到连续均匀网格": "Thin-layer and curvature samples exceed the budget. Switching to a continuous uniform grid.",
+    "八叉树仍未捕获内部采样点，回退到连续均匀网格": "The octree found no interior samples. Switching to a continuous uniform grid.",
+    "栅元触及预览边界，回退到带封口的均匀网格": "The cell touches the preview boundary. Switching to a capped uniform grid.",
+    "四面体等值面为空，回退均匀网格": "The tetrahedral grid has an empty isosurface. Switching to a uniform grid.",
+    "等值面未闭合，回退到连续均匀网格": "The isosurface is open. Switching to a continuous uniform grid."
+  },
+  "lattice.py": {
+    "LAT 只能为 1 或 2": "LAT must be 1 or 2",
+    "LAT 栅元缺少 FILL": "LAT cell is missing FILL",
+    "FILL 晶格条目无效：": "Invalid lattice FILL entry: ",
+    "晶格 FILL 需要三个索引范围": "Lattice FILL requires three index ranges",
+    "晶格索引范围上下界颠倒": "Lattice index range bounds are reversed",
+    "FILL 范围需要 {0} 项，实际 {1} 项": "FILL range requires {0} entries but contains {1}",
+    "LAT 晶格尚不支持": "LAT lattice support is unavailable",
+    "LAT 基元必须由平面交集组成": "The LAT unit cell must be an intersection of planes",
+    "LAT 基元宏体无效": "Invalid LAT unit cell macrobody",
+    "LAT 基元必须是六面体或六棱柱": "The LAT unit cell must be a hexahedron or a hexagonal prism",
+    "LAT 相邻的面必须成对平行，面顺序决定晶格索引方向": "Consecutive LAT faces must form parallel pairs. Face order determines the lattice index directions.",
+    "LAT=1 需要 1 至 3 对边界平面": "LAT=1 requires one to three pairs of boundary planes",
+    "晶格基元宽度必须大于零": "The lattice unit cell width must be positive",
+    "LAT=1 的不同面对应独立的晶格索引方向": "LAT=1 face pairs must define independent lattice index directions",
+    "LAT=2 需要六个侧面及可选两个端面": "LAT=2 requires six side faces and optionally two end faces",
+    "六棱柱晶格基元无有效内部": "The hexagonal lattice unit cell has no valid interior",
+    "无法确定晶格面中心": "Could not determine the lattice face center",
+    "无限晶格缺少有限父边界；请设置采样范围后重建": "The infinite lattice has no finite parent bounds. Set the sampling bounds and rebuild.",
+    "晶格显示范围包含 {0} 个位置，请缩小范围": "The lattice display bounds contain {0} positions. Reduce the bounds."
+  },
+  "analytic_cad.py": {
+    "CAD 布尔运算失败：": "CAD Boolean operation failed: ",
+    "CAD 仿射变换失败": "CAD affine transformation failed",
+    "CAD 转换需要有效的有限边界（cm）": "CAD conversion requires valid, finite bounds in cm",
+    "近退化二次曲面需要更高条件数处理，未降阶近似": "The nearly degenerate quadric requires a solver that can handle its conditioning. No lower-order approximation was used.",
+    "环面参数无效": "Invalid torus parameters",
+    "栅元 {0} 的 CAD 拓扑无效，未导出": "Export skipped cell {0} due to invalid CAD topology",
+    "栅元 {0} 的 CAD 体积无效，未导出": "Export skipped cell {0} due to invalid CAD volume"
+  },
+  "advanced.py": {
+    "变换需要位移、可选方向余弦和 M 参数": "A transformation requires a displacement and allows optional direction cosines and an M parameter",
+    "五方向余弦的公共分量绝对值必须小于 1": "The shared component of the five direction cosines must have an absolute value below 1",
+    "省略方向余弦必须组成一条/两条完整方向向量，或一行一列": "When omitting direction cosines, specify one or two complete direction vectors, or one complete matrix row and one complete column",
+    "旋转方向余弦不正交或方向向量无效": "The rotation matrix is not orthonormal or contains invalid direction vectors",
+    "变换 M 参数必须为 ±1": "The transformation M parameter must be ±1",
+    "宏体没有有限边界": "The macrobody has no finite bounds",
+    "暂不支持 U/FILL/LAT/TRCL": "U/FILL/LAT/TRCL support is unavailable",
+    "LAT 晶格尚不支持": "LAT lattice support is unavailable",
+    "栅元变换错误: ": "Cell transformation error: ",
+    "晶格定义错误：": "Lattice definition error: ",
+    "{0} 数据卡多于栅元卡数": "The {0} data card has more entries than there are cell cards",
+    "栅元 {0} 的 {1} 同时在栅元卡和数据卡定义": "{1} for cell {0} is defined on both the cell card and the data card",
+    "曲面 {0} 缺少变换 TR{1}": "Surface {0} is missing transformation TR{1}",
+    "P 三点不能共线": "The three points defining a P surface must be noncollinear",
+    "REC 方向或短轴半径无效": "Invalid REC axis direction or minor radius",
+    "曲面 {0}: 不支持 {1} 或参数错误": "Surface {0} has unsupported type {1} or invalid parameters",
+    "曲面编号必须为正整数": "The surface ID must be a positive integer",
+    "RPP 上下界顺序错误": "RPP bounds are reversed",
+    "半径必须大于零": "The radius must be positive",
+    "RCC 高度和半径必须大于零": "The RCC height and radius must be positive",
+    "TRC 半径不能为负或同时为零": "TRC radii must be nonnegative and at least one must be positive",
+    "平面法向量不能为零": "The plane normal must be nonzero",
+    "重复曲面 {0}": "Duplicate surface {0}",
+    "宇宙 FILL 循环 {0} -> {1}": "Circular universe FILL reference {0} -> {1}",
+    "FILL 指向不存在的宇宙 {0}": "FILL references undefined universe {0}",
+    "填充容器 {0}: {1}": "Fill container {0}: {1}",
+    "栅元补集存在循环引用": "Circular cell complement reference",
+    "缺少栅元 {0}": "Missing cell {0}",
+    "缺少曲面 {0}": "Missing surface {0}",
+    "薄壁八叉树达到预算且抽样误差超标，改用保留壁面位置的特征网格": "The thin-wall octree reached its budget with sampling error above tolerance. Switching to a feature mesh that preserves the wall positions.",
+    "曲面场包含非有限数值，无法可靠重建": "The surface field contains nonfinite values, so reconstruction cannot proceed reliably"
+  },
+  "geometry.py": {
+    "无效的几何表达式: ": "Invalid geometry expression: ",
+    "# 后需要正栅元编号或括号": "A positive cell ID or an opening parenthesis must follow #",
+    "括号不匹配": "Mismatched parentheses",
+    "几何表达式中的无效标记: ": "Invalid token in geometry expression: ",
+    "不支持曲面 ": "Unsupported surface ",
+    "第 {0} 行: {1}": "Line {0}: {1}",
+    "未读取到栅元。需要标准的标题、栅元、空行、曲面、空行、数据段。": "No cells were read. Use the standard MCNP order of title, cell cards, blank line, surface cards, blank line, and data cards.",
+    "栅元补集存在循环引用": "Circular cell complement reference",
+    "缺少栅元 {0}": "Missing cell {0}",
+    "缺少或不支持曲面 {0}": "Missing or unsupported surface {0}",
+    "栅元 {0}: {1}": "Cell {0}: {1}",
+    "无效或重复栅元编号 {0}": "Invalid or duplicate cell ID {0}",
+    "暂不支持 LIKE/BUT": "LIKE/BUT support is unavailable",
+    "栅元 {0} 的材料或密度无效": "Cell {0} has an invalid material or density",
+    "暂不支持 U/FILL/LAT/TRCL，拒绝显示以免位置错误": "U/FILL/LAT/TRCL support is unavailable. The cell was hidden to avoid displaying it in the wrong location.",
+    "无效或重复曲面编号 {0}": "Invalid or duplicate surface ID {0}",
+    "曲面 {0}: 不支持类型或变换 {1}": "Surface {0} has an unsupported type or transformation {1}",
+    "曲面 {0}: {1} 参数数量或数值错误": "Surface {0} has an incorrect number of {1} parameters or invalid parameter values",
+    "曲面 {0}: RPP 上下界错误": "Surface {0} has invalid RPP bounds",
+    "曲面 {0}: RCC 长度/半径错误": "Surface {0} has an invalid RCC length or radius",
+    "曲面 {0}: 半径必须大于零": "Surface {0} must have a positive radius",
+    "显示范围上界必须大于下界": "The display upper bounds must exceed the lower bounds"
+  },
+  "cad_export.py": {
+    "栅元 {0} 的 CAD/原始 CSG 空间归属不一致：{1}/{2}；未导出": "Export skipped cell {0}. CAD and original CSG disagreed on {1} of {2} test points.",
+    "解析 CAD 实体 {0}/{1} · 栅元 {2}": "Resolving CAD solid {0}/{1} · Cell {2}",
+    "实例装配路径不一致，未导出错误对象": "Export skipped this object because the instance assembly path did not match",
+    "实体为空但尚不能证明原始 CSG 为空，未静默省略": "The resulting solid is empty and the original CSG could not be proven empty. Export stopped.",
+    "存在无法可靠转换的栅元，STEP 未生成：": "STEP export failed because some cells could not be converted reliably: ",
+    "所选范围没有非空 CAD 实体": "The selected scope contains no nonempty CAD solids",
+    "写入实体、材料和颜色…": "Writing solids, materials, and colors…",
+    "STEP 转换失败": "STEP conversion failed",
+    "STEP 写入失败": "Could not write the STEP file",
+    "回读 STEP 并检查实体体积…": "Reading the STEP file back and checking solid volumes…",
+    "STEP 回读失败": "Could not read the STEP file back",
+    "STEP 回读体积不一致：{0} / {1} mm³": "STEP volume mismatch. Expected {0} mm³, read {1} mm³.",
+    "STEP 材料/颜色回读失败": "Could not read material and color data from the STEP file",
+    "STEP 缺少栅元标识": "The STEP file is missing a cell identifier",
+    "STEP 栅元映射回读不一致": "The STEP cell mapping differs from the export",
+    "STEP 材料或密度回读不一致": "The STEP material or density differs from the export",
+    "栅元 {0} 的 STEP 实体回读不一致": "The STEP solids for cell {0} differ from the export",
+    "栅元 {0} 的颜色回读不一致": "The STEP color for cell {0} differs from the export",
+    "STEP 回读缺少栅元": "The STEP file is missing exported cells"
+  },
+  "meshing_runtime.py": {
+    "已取消几何重建": "Geometry reconstruction canceled"
+  },
+  "mcnp_syntax.py": {
+    "输入为空": "The input is empty",
+    "缺少标题和栅元卡": "The title and cell cards are missing",
+    "R 简写前缺少数值": "R shorthand requires a preceding value",
+    "I 插值简写缺少两端数值": "I interpolation shorthand requires values on both sides",
+    "M 简写前缺少数值": "M shorthand requires a preceding value",
+    "输入简写展开超过 200 万项，请缩小晶格范围": "Expanding the shorthand produces more than 2 million entries. Reduce the lattice bounds.",
+    "LIKE/BUT 循环引用：": "Circular LIKE/BUT reference: ",
+    "栅元 {0} 的 LIKE/BUT 格式错误": "Cell {0} has invalid LIKE/BUT syntax",
+    "LIKE 引用了不存在的栅元 {0}": "LIKE references missing cell {0}",
+    "LIKE 栅元 {0} 指定非真空材料时缺少 RHO": "LIKE cell {0} requires RHO when it specifies a nonvoid material"
+  },
+  "mesh_residency.py": {
+    "无法暂存完整几何网格，请检查临时目录 {0} 的可用空间和权限。{1}": "Could not stage the full geometry mesh. Check available space and permissions for the temporary directory {0}.\n{1}"
+  },
+  "native_field.py": {
+    "CSG 求值缓冲区分配失败": "Could not allocate the CSG evaluation buffer"
+  },
+  "void_fill.py": {
+    "补真空需要明确的有限范围（cm）": "Vacuum filling requires explicit finite bounds in cm",
+    "工作输入已含自动补真空卡；如需重新生成，请先撤销上次补真空。": "The working input already contains automatically generated vacuum cards. Undo the previous fill before regenerating them.",
+    "输入尚有解析错误，请先修正；不能把未识别的几何空间当作真空。": "Fix the input parsing errors before generating vacuum cells. Unrecognized geometry is excluded from vacuum generation.",
+    "输入缺少曲面段": "The input is missing the surface section",
+    "无法确定栅元与曲面段分隔位置": "Could not locate the separator between the cell and surface sections",
+    "无限晶格的空 FILL=0 项需要先指定有效填充 universe；未生成可能重叠的真空。": "Assign a valid fill universe to the infinite lattice entry with FILL=0. Vacuum generation stopped to avoid possible overlaps.",
+    "无限晶格覆盖此 universe；只补其子 universe 内部空隙": "An infinite lattice covers this universe. Only gaps in its child universes are filled.",
+    "universe {0} 的补集超过 MCNP 单卡容量；未截断栅元列表。": "The complement for universe {0} exceeds the MCNP limit for a single card. Vacuum generation stopped with the full cell list intact.",
+    "补真空后的输入验证未通过：": "Input validation failed after vacuum filling: ",
+    "原栅元发生非预期变化，补真空已撤销": "Vacuum filling was reverted because an existing cell changed unexpectedly",
+    "universe {0} 的补集验证不一致，未应用": "Vacuum filling stopped because complement verification failed for universe {0}",
+    "原有栅元和材料不变；根 universe 仅补有限范围内的空隙，子 universe 按父容器裁剪；现有真空也计入排除区域。未保存原文件。": "Vacuum cells fill gaps inside the finite root universe bounds and are clipped to parent containers in child universes. Existing vacuum is excluded from the generated cells. Existing cells and materials are preserved, and edits stay in the working input."
+  },
+  "csg_queries.py": {
+    "射线两端必须为不同的有限坐标": "The ray endpoints must be distinct and have finite coordinates",
+    "射线交点超过预算，请缩短射线范围": "Too many ray intersections. Shorten the ray.",
+    "原始输入坐标，不含显示平移/旋转": "Original input coordinates, before display translation and rotation",
+    "数值求根；相切点不形成有限厚度区间。": "Uses numerical root finding. Tangency points do not create intervals of positive thickness.",
+    "固定种子随机抽查；未归属点可能位于模型外，零重叠样本不等于无重叠证明。使用原始输入坐标。": "Random spot check with a fixed seed in the original input coordinates. Unassigned samples may fall outside the model. Zero overlaps among the samples does not establish that the geometry is overlap-free.",
+    "原始 CSG 像素中心判定，包含隐藏栅元；红色表示多个栅元归属，背景表示无归属。分辨率 256×256，不是连续空间完备验证。": "Samples the original CSG at the centers of a 256 × 256 pixel grid, including hidden cells. Red marks pixels assigned to multiple cells. The background marks unassigned pixels. Overlaps between sample points may go undetected."
+  },
+  "crash_monitor.py": {
+    "MCNP Geometry Studio 异常退出报告\n请将本文件发送给开发者。退出码只是诊断线索，不单独证明硬件或输入文件有错。": "MCNP Geometry Studio crash report\nSend this file to the developer. The exit code helps diagnose the crash but cannot identify a hardware or input-file issue on its own."
+  },
+  "mesh_cache.py": {
+    "暂存网格数据不完整": "Staged mesh data is incomplete",
+    "栅元 {0} 的缓存网格校验失败": "Cached mesh validation failed for cell {0}",
+    "无法暂存栅元 {0} 的缓存网格，请检查临时目录空间和权限。{1}": "Could not stage the cached mesh for cell {0}. Check free space and permissions in the temporary directory.\n{1}",
+    "栅元 {0} 与缓存网格标识不符": "The cached mesh ID does not match cell {0}",
+    "读取本机缓存 {0}/{1} 个几何实例…": "Loading cached geometry instances {0}/{1}…",
+    "本机几何缓存写入失败：{0}": "Could not write the local geometry cache: {0}",
+    "无法重置损坏的几何缓存：{0}": "Could not reset the damaged geometry cache: {0}",
+    "保存本机缓存 {0}/{1}…": "Saving to the local geometry cache {0}/{1}…"
+  },
+  "diagnostics.py": {
+    "未处理的功能异常": "Unhandled application exception",
+    "阶段日志写入失败": "Could not write the stage log",
+    "MCNP Geometry Studio 诊断日志\n不包含完整输入文件；请检查内容后自行发送。\n": "MCNP Geometry Studio diagnostic log\nReview this log before sharing. The full input file is omitted.\n",
+    "\n--- 最近一次异常退出：": "\n--- Most recent crash: ",
+    "\n--- 当前解析与重建报告 ---\n": "\n--- Current parsing and reconstruction report ---\n"
+  },
+  "runtime_health.py": {
+    "系统可用提交内存不足以安全安装三维场景。已停止本次显示安装，保留原模型；请关闭占内存程序或增加 Windows 分页文件后重试，也可使用指定栅元加载。没有降低精度或丢弃栅元。": "Windows has insufficient available commit memory to install the 3D scene safely. The original scene was retained at full precision. Close memory-intensive programs or increase the Windows paging file before retrying. You can also load selected cells."
+  },
+  "macrobody.py": {
+    "宏体包含零长度方向": "The macrobody contains a zero-length direction vector",
+    "ARB 面顶点编号无效": "Invalid ARB face vertex ID",
+    "ARB 至少需要四个已引用顶点": "ARB requires at least four referenced vertices",
+    "宏体高度必须大于零": "The macrobody height must be positive",
+    "REC 轴必须非零且互相垂直": "REC axes must be nonzero and mutually perpendicular",
+    "HEX/RHP 侧面方向必须垂直于高度方向": "The HEX/RHP side-face direction must be perpendicular to the height direction",
+    "ELL 长轴参数不能为零": "The ELL major-axis parameter must be nonzero",
+    "ELL 长轴长度必须大于焦距": "The ELL major-axis length must exceed the focal distance",
+    "ARB 面顶点不共面": "The ARB face vertices are not coplanar"
+  },
+  "scene_planner.py": {
+    "FILL 循环：{0} → {1}": "Circular FILL reference: {0} → {1}",
+    "FILL 引用了未定义的 universe {0}": "FILL references undefined universe {0}"
+  },
+  "reconstruction.py": {
+    "原始重建失败，世界坐标复核仍未获得网格：{0}": "The initial reconstruction failed and the world-coordinate retry produced no mesh: {0}",
+    "自动": "Automatic",
+    "固定 {0} 个进程": "Fixed at {0}",
+    "{0} · {1} 个重建进程": "{0} · Reconstruction workers: {1}",
+    "{0} · 待重建 {1} 个实例": "{0} · Instances to rebuild: {1}",
+    "源栅元 {0} / 实例 {1}：": "Source cell {0} / instance {1}: ",
+    "{0} · 重建 {1}/{2} · 源栅元 {3} / 实例 {4} · 耗时 {5} 秒": "{0} · Rebuilt {1}/{2} · Source cell {3} / instance {4} · {5} s elapsed",
+    "正在启动 {0} 个固定重建进程…": "Starting {0} reconstruction workers in fixed mode…",
+    "重建进程启动数量与固定设置不一致": "The number of reconstruction workers that started differs from the fixed setting",
+    "并行任务返回的栅元不完整": "The parallel task did not return all expected cells",
+    "并行网格与返回的实例编号或面数不符": "The parallel mesh does not match the reported instance ID or face count",
+    "固定 {0} 个进程重建期间有进程退出，请检查内存及运行日志。": "A worker exited during reconstruction in fixed mode with {0} workers. Check available memory and the runtime logs.",
+    "几何工作进程连续异常退出；已保留原模型。请导出诊断日志，未将失败栅元静默省略。": "Geometry workers exited unexpectedly on successive attempts. The original model was retained. Export the diagnostic log for details on the failed cells.",
+    "重建任务未完整结束，未安装部分结果": "Reconstruction was incomplete. The application kept the previous scene.",
+    "统一重建：新建 {0} 个实例，缓存 {1} 个；计算 {2} 秒，缓存写入 {3} 秒，并行进程 {4}。": "Reconstruction built {0} instances and reused {1} cached instances. Computation took {2} s and cache writes took {3} s with {4} workers.",
+    "父子 CSG 已确认裁空的 FILL 放置：{0} 处。每处按装配变换单独核对，同一源栅元在其他位置仍可有实体。": "Parent-child CSG confirmed {0} empty FILL placements after clipping. Each placement was checked with its own assembly transform. The same source cell can contain geometry elsewhere.",
+    "重建耗时最长的栅元（选中任一栅元可查看其耗时）\n": "Slowest cells to reconstruct. Select a cell to see its reconstruction time.\n",
+    "源栅元 {0} / 实例 {1}　{2} 秒": "Source cell {0} / instance {1} · {2} s"
+  },
+  "reconstruction_schedule.py": {
+    "固定进程数必须在 1 到 {0} 之间": "The fixed worker count must be between 1 and {0}"
+  },
+  "payload_spool.py": {
+    "暂存网格数据不完整": "Staged mesh data is incomplete"
+  },
+  "state_io.py": {
+    "state 读写失败": "Could not read or write the state file",
+    "正在保存 state 几何 {0}/{1}…": "Saving geometry to the state file {0}/{1}…",
+    "state 描述文件过大": "The state metadata file is too large",
+    "不支持的 state 文件格式或版本": "Unsupported state file format or version",
+    "正在恢复 state 栅元信息（不重建几何）…": "Restoring cell information from the state file…",
+    "state 网格编号无效": "Invalid mesh IDs in the state file",
+    "state 网格 {0} 对应的栅元无法解析：{1}": "Could not parse the cell for state mesh {0}: {1}",
+    "state 栅元引用无效": "Invalid cell references in the state file",
+    "state 单个网格超过 8 GiB": "A mesh in the state file exceeds 8 GiB",
+    "栅元 {0} 的网格无效": "Invalid mesh for cell {0}",
+    "state 网格 {0} 的内嵌实例编号与索引不一致": "The embedded instance ID for state mesh {0} does not match the index",
+    "正在恢复 state 几何 {0}/{1}…": "Restoring geometry from the state file {0}/{1}…",
+    "从 state 恢复 {0} 个已生成网格；没有调用几何重建。": "Restored {0} existing meshes from the state file without reconstructing geometry.",
+    "state 输入为空": "The state file contains empty input",
+    "state 几何范围无效": "Invalid geometry bounds in the state file",
+    "state 分辨率无效": "Invalid resolution in the state file",
+    "state 自适应开关无效": "Invalid adaptive reconstruction setting in the state file",
+    "state 变换无效": "Invalid transformation in the state file",
+    "state 视角无效": "Invalid camera in the state file",
+    "state 透明度无效": "Invalid opacity in the state file",
+    "state 编辑文本无效": "Invalid editor text in the state file",
+    "state 窗口或编辑状态无效": "Invalid window or editor state in the state file",
+    "state 页面无效": "Invalid tab in the state file",
+    "state 二维剖面设置无效": "Invalid 2D Section settings in the state file",
+    "state 编辑范围无效": "Invalid editor bounds in the state file",
+    "state 编辑精度无效": "Invalid pending resolution in the state file",
+    "state 可见栅元无效": "Invalid visible cell list in the state file",
+    "state 材料颜色无效": "Invalid material color in the state file",
+    "state 视角比例无效": "Invalid camera scale in the state file",
+    "state 剖切参数无效": "Invalid 3D Clip parameters in the state file",
+    "state 剖切位置无效": "Invalid 3D Clip position in the state file"
+  },
+  "state_assembly.py": {
+    "state 装配版本不受支持": "Unsupported assembly version in the state file",
+    "state 缺少原始装配范围或装配身份": "The state file is missing the original assembly bounds or identity",
+    "state 原始装配范围无效": "Invalid original assembly bounds in the state file",
+    "state 装配裁剪标记无效": "Invalid assembly clipping flag in the state file",
+    "state 栅元编号与装配身份不匹配，无法确定存档网格的归属": "The cell IDs do not match the assembly identity. Saved meshes cannot be assigned to cells.",
+    "旧 state 的隐式晶格依赖原始装配范围，存档仅有重建范围。无法确认网格所属的晶格位置；请用原版本查看此快照，或重新打开输入文件。": "This older state file contains only reconstruction bounds. Its implicit lattice requires the original assembly bounds to identify each mesh's lattice position. Open this snapshot in the original version or reopen the input file.",
+    "旧 state 已按原晶格枚举恢复网格及编号；重新打开输入文件可使用新版晶格放置。": "The older snapshot's meshes and IDs were restored using its original lattice enumeration. Reopen the input file to use the updated lattice placement.",
+    "旧 state 的 ARB 网格按存档原样恢复。含未使用顶点的 ARB 在旧版可能重建错误，请重新打开输入文件并重建后核对形状和体积。": "The ARB meshes were restored as saved. Older versions may reconstruct ARB cells with unused vertices incorrectly. Reopen the input file, reconstruct it, and verify the shape and volume."
+  },
+  "launcher.py": {
+    "软件启动失败": "Application startup failed",
+    "启动失败，详细记录已保存至：\n": "Startup failed. A detailed log was saved to\n"
+  },
+  "studio_runtime/task_controller.py": {
+    "上一项任务尚未结束": "The previous task is still running",
+    "任务已登记": "The task is already registered",
+    "后台任务结果安装失败": "Could not install the background task result",
+    "任务结果处理失败": "Could not apply the task result",
+    "\n详细记录见“帮助 → 运行日志”。": "\nSee Help → Runtime Logs for details.",
+    "已取消加载，保留原几何；编辑区修改尚未应用。": "Loading canceled. The original geometry is still displayed and editor changes remain pending.",
+    "正在结束已取消的后台任务…": "Finishing cleanup for the canceled background task…"
+  },
+  "studio_runtime/tasks.py": {
+    "后台任务失败": "Background task failed"
+  },
+  "studio_runtime/mesh_io.py": {
+    "网格序列化失败": "Mesh serialization failed",
+    "网格数据损坏": "The mesh data is corrupt"
+  }
+}

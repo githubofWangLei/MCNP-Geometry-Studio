@@ -1,0 +1,306 @@
+{
+  "materials": [
+    {
+      "name": "Water",
+      "density": 1,
+      "elements": {
+        "H": 0.11190305345269862,
+        "O": 0.8880969465473014
+      },
+      "basis": "mass",
+      "reference": "https://github.com/Geant4/geant4/blob/v11.4.0/source/materials/src/G4NistMaterialBuilder.cc (G4_WATER)"
+    },
+    {
+      "name": "Generic stainless steel (excludes 316L)",
+      "density": 8,
+      "elements": {
+        "Fe": 0.7462,
+        "Cr": 0.169,
+        "Ni": 0.0848
+      },
+      "basis": "mass",
+      "reference": "https://github.com/Geant4/geant4/blob/v11.4.0/source/materials/src/G4NistMaterialBuilder.cc (G4_STAINLESS-STEEL)"
+    },
+    {
+      "name": "Striated muscle (ICRU)",
+      "density": 1.04,
+      "elements": {
+        "H": 0.102102,
+        "C": 0.123123,
+        "N": 0.035035,
+        "O": 0.72973,
+        "Na": 0.001001,
+        "P": 0.002002,
+        "S": 0.004004,
+        "K": 0.003003
+      },
+      "basis": "mass",
+      "reference": "https://github.com/Geant4/geant4/blob/v11.4.0/source/materials/src/G4NistMaterialBuilder.cc (G4_MUSCLE_STRIATED_ICRU)"
+    },
+    {
+      "name": "Polyethylene",
+      "density": 0.94,
+      "elements": {
+        "C": 0.8562805879111735,
+        "H": 0.1437194120888266
+      },
+      "basis": "mass",
+      "reference": "https://github.com/Geant4/geant4/blob/v11.4.0/source/materials/src/G4NistMaterialBuilder.cc (G4_POLYETHYLENE)"
+    },
+    {
+      "name": "Pure aluminum",
+      "density": 2.699,
+      "elements": {
+        "Al": 1
+      },
+      "basis": "mass",
+      "reference": "Geant4 G4_Al"
+    },
+    {
+      "name": "Example Al-Mg-Si-Cu-Cr aluminum alloy (verify before use)",
+      "density": 2.7,
+      "elements": {
+        "Al": 0.979,
+        "Mg": 0.01,
+        "Si": 0.006,
+        "Cu": 0.003,
+        "Cr": 0.002
+      },
+      "basis": "mass",
+      "reference": "Example engineering composition. Verify and edit it against the applicable grade or measured batch before use."
+    }
+  ],
+  "isotopes": {
+    "H": [
+      {
+        "zaid": 1001,
+        "abundance": 0.99984426,
+        "mass": 1.007825031898
+      },
+      {
+        "zaid": 1002,
+        "abundance": 0.00015574,
+        "mass": 2.014101777844
+      }
+    ],
+    "C": [
+      {
+        "zaid": 6012,
+        "abundance": 0.988922,
+        "mass": 12.0
+      },
+      {
+        "zaid": 6013,
+        "abundance": 0.011078,
+        "mass": 13.00335483534
+      }
+    ],
+    "N": [
+      {
+        "zaid": 7014,
+        "abundance": 0.996337,
+        "mass": 14.00307400425
+      },
+      {
+        "zaid": 7015,
+        "abundance": 0.003663,
+        "mass": 15.00010889827
+      }
+    ],
+    "O": [
+      {
+        "zaid": 8016,
+        "abundance": 0.9976206,
+        "mass": 15.99491461926
+      },
+      {
+        "zaid": 8017,
+        "abundance": 0.000379,
+        "mass": 16.99913175595
+      },
+      {
+        "zaid": 8018,
+        "abundance": 0.0020004,
+        "mass": 17.99915961214
+      }
+    ],
+    "Na": [
+      {
+        "zaid": 11023,
+        "abundance": 1.0,
+        "mass": 22.98976928195
+      }
+    ],
+    "Mg": [
+      {
+        "zaid": 12024,
+        "abundance": 0.78951,
+        "mass": 23.985041689
+      },
+      {
+        "zaid": 12025,
+        "abundance": 0.1002,
+        "mass": 24.985836966
+      },
+      {
+        "zaid": 12026,
+        "abundance": 0.11029,
+        "mass": 25.982592972
+      }
+    ],
+    "Al": [
+      {
+        "zaid": 13027,
+        "abundance": 1.0,
+        "mass": 26.981538408
+      }
+    ],
+    "Si": [
+      {
+        "zaid": 14028,
+        "abundance": 0.9222968,
+        "mass": 27.97692653442
+      },
+      {
+        "zaid": 14029,
+        "abundance": 0.0468316,
+        "mass": 28.97649466434
+      },
+      {
+        "zaid": 14030,
+        "abundance": 0.0308716,
+        "mass": 29.973770137
+      }
+    ],
+    "P": [
+      {
+        "zaid": 15031,
+        "abundance": 1.0,
+        "mass": 30.97376199768
+      }
+    ],
+    "S": [
+      {
+        "zaid": 16032,
+        "abundance": 0.9504074,
+        "mass": 31.97207117354
+      },
+      {
+        "zaid": 16033,
+        "abundance": 0.0074869,
+        "mass": 32.97145890862
+      },
+      {
+        "zaid": 16034,
+        "abundance": 0.0419599,
+        "mass": 33.967867011
+      },
+      {
+        "zaid": 16036,
+        "abundance": 0.0001458,
+        "mass": 35.967080692
+      }
+    ],
+    "K": [
+      {
+        "zaid": 19039,
+        "abundance": 0.932581,
+        "mass": 38.96370648482
+      },
+      {
+        "zaid": 19040,
+        "abundance": 0.000117,
+        "mass": 39.963998165
+      },
+      {
+        "zaid": 19041,
+        "abundance": 0.067302,
+        "mass": 40.96182525611
+      }
+    ],
+    "Cr": [
+      {
+        "zaid": 24050,
+        "abundance": 0.04345,
+        "mass": 49.946042209
+      },
+      {
+        "zaid": 24052,
+        "abundance": 0.83789,
+        "mass": 51.940504714
+      },
+      {
+        "zaid": 24053,
+        "abundance": 0.09501,
+        "mass": 52.940646304
+      },
+      {
+        "zaid": 24054,
+        "abundance": 0.02365,
+        "mass": 53.938877359
+      }
+    ],
+    "Fe": [
+      {
+        "zaid": 26054,
+        "abundance": 0.05845,
+        "mass": 53.939608189
+      },
+      {
+        "zaid": 26056,
+        "abundance": 0.91754,
+        "mass": 55.934935537
+      },
+      {
+        "zaid": 26057,
+        "abundance": 0.02119,
+        "mass": 56.93539195
+      },
+      {
+        "zaid": 26058,
+        "abundance": 0.00282,
+        "mass": 57.933273575
+      }
+    ],
+    "Ni": [
+      {
+        "zaid": 28058,
+        "abundance": 0.680769,
+        "mass": 57.93534165
+      },
+      {
+        "zaid": 28060,
+        "abundance": 0.262231,
+        "mass": 59.930785129
+      },
+      {
+        "zaid": 28061,
+        "abundance": 0.011399,
+        "mass": 60.931054819
+      },
+      {
+        "zaid": 28062,
+        "abundance": 0.036345,
+        "mass": 61.928344753
+      },
+      {
+        "zaid": 28064,
+        "abundance": 0.009256,
+        "mass": 63.927966228
+      }
+    ],
+    "Cu": [
+      {
+        "zaid": 29063,
+        "abundance": 0.6915,
+        "mass": 62.929597119
+      },
+      {
+        "zaid": 29065,
+        "abundance": 0.3085,
+        "mass": 64.927789476
+      }
+    ]
+  },
+  "isotope_source": "https://github.com/openmc-dev/openmc/tree/develop/openmc/data (natural abundances and AME2020 isotope masses; data only)"
+}

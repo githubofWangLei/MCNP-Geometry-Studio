@@ -1,0 +1,46 @@
+# Python and package builds
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+*.egg-info/
+/build/
+/dist/
+
+# Local application data and user work
+/cache/
+/profiles/
+/logs/
+/userdata/
+user_materials.json
+cross_section_profiles.json
+*.log
+*.mgstate
+*.mgview
+
+# Keep private resources out of the public repository
+/assets/donation_alipay.jpg
+/assets/donation_wechat.jpg
+/examples/*
+!/examples/demo.i
+
+# Local acceptance output
+/verification/
+/verification_*/
+/gui_verification.txt
+/*_verification.json
+/preview.png
+/window_preview.png
+/interaction_preview.png
+/guides_preview.png
+/section_canvas_test.png
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

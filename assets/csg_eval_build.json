@@ -1,0 +1,11 @@
+{
+  "source_sha256": "1778855846ec128a86b03b563d96fcca63039daed9b9353aa069770d43441333",
+  "binary_sha256": "9c9ade63e52ab4daf008bd71722acc73319789521442afd37787884ede288e9f",
+  "compiler": "gcc.exe (x86_64-posix-seh-rev1, Built by MinGW-Builds project) 13.1.0",
+  "flags": [
+    "-O3",
+    "-std=c11",
+    "-shared",
+    "-static-libgcc"
+  ]
+}

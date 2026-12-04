@@ -1,0 +1,18 @@
+MCNP Geometry Studio 0.56 CAD components
+
+OCP Python bindings / cadquery-ocp-novtk 7.9.3.1.1:
+https://github.com/CadQuery/OCP/releases/tag/7.9.3.1.1
+https://pypi.org/project/cadquery-ocp-novtk/7.9.3.1.1/
+Apache 2.0; see OCP_APACHE_LICENSE.txt.
+
+Open CASCADE Technology 7.9.3:
+https://github.com/Open-Cascade-SAS/OCCT/archive/refs/tags/V7_9_3.tar.gz
+https://github.com/CadQuery/ocp-build-system/tree/v7.9.3.1.1
+LGPL 2.1 with Open CASCADE exception. See OCCT_LGPL_21.txt and
+OCCT_LGPL_EXCEPTION.txt. The linked wheel build recipe contains the patches
+applied by its upstream builder. Studio adds no patches to the CAD DLLs.
+
+In the portable build, use interface-compatible CAD DLLs under
+runtime/cadquery_ocp_novtk.libs while Studio is closed. Keep the packaged
+DLL filenames and relative paths. Debugging LGPL library modifications is
+permitted. See THIRD_PARTY_NOTICES.md for other notices and source links.
