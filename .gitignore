@@ -44,3 +44,24 @@ cross_section_profiles.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Source subdirectory build and local data
+/src/build/
+/src/dist/
+/src/cache/
+/src/profiles/
+/src/logs/
+/src/userdata/
+/src/assets/donation_alipay.jpg
+/src/assets/donation_wechat.jpg
+/src/examples/*
+!/src/examples/demo.i
+/src/verification/
+/src/verification_*/
+/src/gui_verification.txt
+/src/*_verification.json
+/src/preview.png
+/src/window_preview.png
+/src/interaction_preview.png
+/src/guides_preview.png
+/src/section_canvas_test.png

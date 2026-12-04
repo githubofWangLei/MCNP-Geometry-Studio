@@ -1,11 +1,13 @@
 * text=auto eol=lf
 
 # These inputs are kept byte-for-byte. The native source is hash-checked at build time.
-/native/csg_eval.c -text
-/examples/demo.i -text
+/src/native/csg_eval.c -text
+/src/examples/demo.i -text
 
 *.dll binary
 *.ico binary
 *.jpg binary
+/manuals/examples/demo.i -text
+
 *.pdf binary
 *.png binary

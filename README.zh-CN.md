@@ -2,9 +2,11 @@
 
 简体中文 · [English](README.md)
 
+[源码](src/) · [双语说明书](manuals/) · [Windows 下载](executables/)
+
 MCNP Geometry Studio 是一个在 Windows 本地运行的桌面工具，用于打开 MCNP 输入文件、检查构造实体几何（CSG）和材料，以及导出 CAD 实体和网格。使用软件无需安装 MCNP。
 
-![MCNP Geometry Studio v0.56 中文界面，显示示例几何、栅元列表、材料库和栅元信息](docs/images/zh-CN/workspace.png)
+![MCNP Geometry Studio v0.56 中文界面，显示示例几何、栅元列表、材料库和栅元信息](manuals/images/zh-CN/workspace.png)
 
 ## 下载 v0.56
 
@@ -17,11 +19,11 @@ MCNP Geometry Studio 是一个在 Windows 本地运行的桌面工具，用于�
 
 ## 快速上手
 
-1. 点击 **文件 → 载入示例** 熟悉界面，或通过 **文件 → 打开输入** 打开自己的模型。示例输入也可以直接查看，见 [`examples/demo.i`](examples/demo.i)。
+1. 点击 **文件 → 载入示例** 熟悉界面，或通过 **文件 → 打开输入** 打开自己的模型。示例输入也可以直接查看，见 [`examples/demo.i`](src/examples/demo.i)。
 2. 在 **MCNP几何** 下展开材料组并选中一个栅元，在视图下方查看栅元信息。右键可定位其输入卡片。
 3. 使用 **三维剖切** 观察模型内部，或使用 **二维切面** 查看平面截面。通过 **文件 → 保存 state…** 保存工作台状态。
 
-点击打开带界面截图、逐步操作和故障排查的 [中文图文说明书](docs/Manual_zh-CN.md) 或 [English user manual](docs/Manual_en-US.md)。
+点击打开带界面截图、逐步操作和故障排查的 [中文图文说明书](manuals/Manual_zh-CN.md) 或 [English user manual](manuals/Manual_en-US.md)。
 
 ## 主要功能
 
@@ -38,6 +40,7 @@ MCNP Geometry Studio 是一个在 Windows 本地运行的桌面工具，用于�
 在 Windows 上使用 64 位 Python 3.11。打开 PowerShell 并切换到仓库根目录，创建虚拟环境、安装依赖并启动中文版：
 
 ```powershell
+cd src
 py -3.11 -m venv .venv
 $py = '.\.venv\Scripts\python.exe'
 & $py -m pip install -c constraints-windows-v0.56.txt -r requirements.txt
@@ -60,10 +63,10 @@ $py = '.\.venv\Scripts\python.exe'
 & $py -X utf8 build_exe.py --english --onedir --name MCNPGeometryStudio_v56_EN
 ```
 
-构建结果在 `dist/MCNPGeometryStudio_v56/` 和 `dist/MCNPGeometryStudio_v56_EN/`。分发时请保留对应目录的完整内容。
+构建结果在 `src/dist/MCNPGeometryStudio_v56/` 和 `src/dist/MCNPGeometryStudio_v56_EN/`。分发时请保留对应目录的完整内容，并附上项目许可证及第三方声明。
 
 ## 反馈与许可证
 
 反馈问题时请提供软件版本、Windows 版本、操作步骤和相关栅元编号。可附上允许分享的最小输入示例，发布日志前请检查其中的内容。可提交 [GitHub Issue](https://github.com/githubofWangLei/MCNP-Geometry-Studio/issues)，也可通过 **关于软件 → 联系作者** 反馈。
 
-项目许可证见 [Apache-2.0](LICENSE)，随包分发的依赖及许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+项目许可证见 [Apache-2.0](LICENSE)，随包分发的依赖及许可见 [THIRD_PARTY_NOTICES.md](src/THIRD_PARTY_NOTICES.md)。

@@ -2,9 +2,11 @@
 
 English · [简体中文](README.zh-CN.md)
 
+[Source code](src/) · [Manuals](manuals/) · [Windows downloads](executables/)
+
 MCNP Geometry Studio is a Windows desktop workbench for opening MCNP input decks, inspecting constructive solid geometry (CSG) and materials, and exporting CAD solids and meshes. It runs locally and does not require MCNP to be installed.
 
-![MCNP Geometry Studio v0.56 showing the sample model, cell tree, materials, and cell information](docs/images/en-US/workspace.png)
+![MCNP Geometry Studio v0.56 showing the sample model, cell tree, materials, and cell information](manuals/images/en-US/workspace.png)
 
 ## Download v0.56
 
@@ -17,11 +19,11 @@ Extract the entire ZIP to a local directory, keep the executable with its `runti
 
 ## Quick start
 
-1. Open **File → Load Example** to try the bundled deck, or **File → Open Input** to open your own. The bundled deck is also available as [`examples/demo.i`](examples/demo.i).
+1. Open **File → Load Example** to try the bundled deck, or **File → Open Input** to open your own. The bundled deck is also available as [`examples/demo.i`](src/examples/demo.i).
 2. Expand a material group in **MCNP Geometry** and select a cell. Inspect its details below the viewport or right-click the cell to locate its input card.
 3. Use **3D Clip** to look inside the model or **2D Section** to view a planar cut. Use **File → Save State File…** to save the workbench state.
 
-Read the [illustrated English manual](docs/Manual_en-US.md) or [中文图文说明书](docs/Manual_zh-CN.md) for screenshots, full procedures, and troubleshooting.
+Read the [illustrated English manual](manuals/Manual_en-US.md) or [中文图文说明书](manuals/Manual_zh-CN.md) for screenshots, full procedures, and troubleshooting.
 
 ## Features
 
@@ -38,6 +40,7 @@ The 3D preview can use adaptive meshing. Use the parse and rebuild report and or
 Use 64-bit Python 3.11 on Windows. From the repository root in PowerShell, install the dependencies in a virtual environment and run the Chinese edition:
 
 ```powershell
+cd src
 py -3.11 -m venv .venv
 $py = '.\.venv\Scripts\python.exe'
 & $py -m pip install -c constraints-windows-v0.56.txt -r requirements.txt
@@ -60,10 +63,10 @@ To run tests and build both portable Windows distributions:
 & $py -X utf8 build_exe.py --english --onedir --name MCNPGeometryStudio_v56_EN
 ```
 
-The builds appear in `dist/MCNPGeometryStudio_v56/` and `dist/MCNPGeometryStudio_v56_EN/`. Distribute the complete output directory for each edition.
+The builds appear in `src/dist/MCNPGeometryStudio_v56/` and `src/dist/MCNPGeometryStudio_v56_EN/`. To redistribute a build, keep the complete output directory and include the project license and third-party notices.
 
 ## Support and licensing
 
 For a bug report, include the version, Windows version, the operation and any affected cell IDs. Attach a small input deck that you can share, and review any diagnostics before posting them. Open a [GitHub issue](https://github.com/githubofWangLei/MCNP-Geometry-Studio/issues) or use **About → Contact the Author**.
 
-See [Apache-2.0](LICENSE) for the project license and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for bundled dependencies.
+See [Apache-2.0](LICENSE) for the project license and [THIRD_PARTY_NOTICES.md](src/THIRD_PARTY_NOTICES.md) for bundled dependencies.
