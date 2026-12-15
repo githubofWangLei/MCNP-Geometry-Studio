@@ -1,43 +1,44 @@
 # MCNP Geometry Studio
 
-简体中文 · [English](README.md)
+**简体中文** · [English](README.md)
 
-[源码](src/) · [双语说明书](manuals/) · [Windows 下载](executables/)
+在 Windows 本地打开 MCNP 输入文件，查看三维栅元和材料分布，检查几何并导出 CAD 实体。
 
-MCNP Geometry Studio 是一个在 Windows 本地运行的桌面工具，用于打开 MCNP 输入文件、检查构造实体几何（CSG）和材料，以及导出 CAD 实体和网格。使用软件无需安装 MCNP。
+## [⬇ 下载 v1.0 双语版 · Windows x64 可执行文件](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v1.0/MCNPGeometryStudio_v1.0.exe)
 
-![MCNP Geometry Studio v0.56 中文界面，显示示例几何、栅元列表、材料库和栅元信息](manuals/images/zh-CN/workspace.png)
+**单文件 EXE · 193.9 MiB · 简体中文 / English** &nbsp; [版本说明](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/tag/v1.0) · [SHA-256 校验值](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v1.0/SHA256SUMS.txt)
 
-## 下载 v0.56
+下载后双击 [`MCNPGeometryStudio_v1.0.exe`](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v1.0/MCNPGeometryStudio_v1.0.exe) 即可运行，无需解压，也无需另装 Python 或 MCNP。首次启动默认使用简体中文，通过 **语言 → English** 切换界面，下次启动会沿用上次选择。
 
-| Windows x64 版本 | 下载 | 解压后运行 |
-| --- | --- | --- |
-| 简体中文 | [Windows ZIP](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v0.56/MCNPGeometryStudio_v56_Windows_x64.zip) | `MCNPGeometryStudio_v56.exe` |
-| English | [Windows ZIP](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v0.56/MCNPGeometryStudio_v56_EN_Windows_x64.zip) | `MCNPGeometryStudio_v56_EN.exe` |
+> **版本提示**　[公开源码](src/)与图文手册（[中文](manuals/Manual_zh-CN.md) · [English](manuals/Manual_en-US.md)）仍对应 v0.56。GitHub 自动生成的源码压缩包也包含该版代码。运行 v1.0 请直接下载上方 EXE。
 
-将 ZIP 完整解压到本机目录，保持 EXE 与 `runtime` 目录在一起，双击 EXE 即可启动。发布包自带 Python 和运行依赖。[v0.56 发布页](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/tag/v0.56)也提供文件校验值和离线说明书。
+![v0.56 手册中的示例模型、材料树和栅元信息](manuals/images/zh-CN/workspace.png)
 
-## 快速上手
+## 一分钟上手
 
-1. 点击 **文件 → 载入示例** 熟悉界面，或通过 **文件 → 打开输入** 打开自己的模型。示例输入也可以直接查看，见 [`examples/demo.i`](src/examples/demo.i)。
-2. 在 **MCNP几何** 下展开材料组并选中一个栅元，在视图下方查看栅元信息。右键可定位其输入卡片。
-3. 使用 **三维剖切** 观察模型内部，或使用 **二维切面** 查看平面截面。通过 **文件 → 保存 state…** 保存工作台状态。
-
-点击打开带界面截图、逐步操作和故障排查的 [中文图文说明书](manuals/Manual_zh-CN.md) 或 [English user manual](manuals/Manual_en-US.md)。
+1. **打开模型**　点击 **文件 → 载入示例**，也可以将自己的 MCNP 输入文件拖到主窗口。[查看示例输入](src/examples/demo.i)
+2. **定位栅元**　展开左侧材料组，双击栅元即可放大定位。点击 **框选** 后，从左往右拖动选中完全包裹的栅元，从右往左拖动选中选框碰到的栅元。
+3. **观察内部**　使用 **三维剖切** 移动剖切面，或使用 **二维切面** 查看指定坐标处的截面。
+4. **保存结果**　保存 `.mgstate` 工作台快照，方便下次恢复场景。需要 CAD 或网格文件时，点击 **文件 → 导出**。
 
 ## 主要功能
 
-- 读取 MCNP 文本输入，重建整套装配或指定栅元，检查源栅元号、材料、universe 路径、包围盒、密度、重建耗时和可计算的体积。
-- 在三维视图中显隐、隔离和高亮栅元，使用方向立方体、网格标尺、三维剖切、二维切面及全屏查看。可导出当前视图的图像，支持相应格式下的透明背景。
-- 定位 MCNP 原始卡片，编辑工作副本，导入材料卡，批量调整材料与密度，并将可复用的材料配方保存到本地。
-- 按原始 CSG 查询点归属、射线穿越和剖面，抽查重叠与未归属空间，预览自动补真空结果后再应用到工作输入。
-- 保存和恢复 `.mgstate` 工作台快照。支持导出 STL、VTK、VTP、PLY、分面 STEP、MCSP 表面预览和受支持的解析 STEP 实体。
+| 操作 | 支持的功能 |
+| --- | --- |
+| 几何重建 | 加载整个装配或指定栅元，查看源栅元号、universe 路径、包围盒、重建耗时和估算体积。 |
+| 三维查看 | 隐藏或隔离栅元，使用网格标尺、方向立方体和全屏视图，保存视口图片。 |
+| 材料编辑 | 将材料卡拖入材料库，批量修改材料与密度，保存本地配方，定位原始输入卡片。 |
+| 几何检查 | 查询原始 CSG 的点归属和射线穿越情况，抽查重叠与空隙，预览自动补真空的结果。 |
+| 几何导出 | 导出 STL、VTK、VTP、PLY、MCSP 表面预览、分面 STEP，以及受支持的解析 STEP 实体。 |
 
-三维预览可使用自适应网格。遇到缺失、薄壁或重叠等情况，请结合解析与重建报告和原始 CSG 查询检查。粒子输运和核数据验证需要在各自的工作流中完成。
+三维视图使用网格预览。检查薄壁或缺失结构时，请结合解析与重建报告及原始 CSG 查询结果。使用导出的实体前，请查看 STEP 验证报告。
 
-## 从源码运行或构建
+## 构建公开的 v0.56 源码
 
-在 Windows 上使用 64 位 Python 3.11。打开 PowerShell 并切换到仓库根目录，创建虚拟环境、安装依赖并启动中文版：
+<details>
+<summary>Windows · 64 位 Python 3.11 · PowerShell</summary>
+
+从仓库根目录执行以下命令，启动 v0.56 中文版。
 
 ```powershell
 cd src
@@ -47,14 +48,14 @@ $py = '.\.venv\Scripts\python.exe'
 & $py -X utf8 launcher.py
 ```
 
-如需以源码方式启动英文版，先生成英文工作目录：
+如需以源码方式启动英文版，先生成英文工作目录。
 
 ```powershell
 & $py -X utf8 localize_english.py --stage build/english-source
 & $py -X utf8 build/english-source/launcher.py
 ```
 
-运行测试并构建两个 Windows 便携版：
+运行测试并构建两个 Windows 便携版。
 
 ```powershell
 & $py -m unittest discover -s tests -v
@@ -65,8 +66,10 @@ $py = '.\.venv\Scripts\python.exe'
 
 构建结果在 `src/dist/MCNPGeometryStudio_v56/` 和 `src/dist/MCNPGeometryStudio_v56_EN/`。分发时请保留对应目录的完整内容，并附上项目许可证及第三方声明。
 
+</details>
+
 ## 反馈与许可证
 
-反馈问题时请提供软件版本、Windows 版本、操作步骤和相关栅元编号。可附上允许分享的最小输入示例，发布日志前请检查其中的内容。可提交 [GitHub Issue](https://github.com/githubofWangLei/MCNP-Geometry-Studio/issues)，也可通过 **关于软件 → 联系作者** 反馈。
+通过 [GitHub Issues](https://github.com/githubofWangLei/MCNP-Geometry-Studio/issues) 或 **关于软件 → 联系作者** 反馈问题。请提供软件版本、Windows 版本、复现步骤和相关栅元编号。分享日志和示例前请先移除敏感信息。
 
-项目许可证见 [Apache-2.0](LICENSE)，随包分发的依赖及许可见 [THIRD_PARTY_NOTICES.md](src/THIRD_PARTY_NOTICES.md)。
+[公开源码许可 · Apache-2.0](LICENSE) · [v0.56 第三方声明](src/THIRD_PARTY_NOTICES.md)

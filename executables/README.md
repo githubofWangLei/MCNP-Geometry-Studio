@@ -1,12 +1,13 @@
-# Windows 便携版 / Windows portable builds
+# MCNP Geometry Studio · Windows x64
 
-| 语言 / Language | v0.56 ZIP | 解压后启动 / Launch after extraction |
-| --- | --- | --- |
-| 简体中文 | [下载中文版](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v0.56/MCNPGeometryStudio_v56_Windows_x64.zip) | `MCNPGeometryStudio_v56.exe` |
-| English | [Download English](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v0.56/MCNPGeometryStudio_v56_EN_Windows_x64.zip) | `MCNPGeometryStudio_v56_EN.exe` |
+## [⬇ 下载 v1.0 双语版 EXE · Download v1.0](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v1.0/MCNPGeometryStudio_v1.0.exe)
 
-完整解压 ZIP，将 EXE 和配套的 `runtime` 目录放在一起，双击 EXE。无需另装 Python 或 MCNP。
+**MCNPGeometryStudio_v1.0.exe · 193.9 MiB** &nbsp; [发布说明 / Release notes](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/tag/v1.0) · [SHA-256](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v1.0/SHA256SUMS.txt)
 
-Extract the complete ZIP and keep the `runtime` directory next to the EXE. Double-click the EXE to start. Python and MCNP do not need to be installed separately.
+下载后双击运行，无需解压或安装 Python、MCNP。首次启动默认中文，在 **语言 → English** 中切换界面。
 
-[v0.56 Release](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/tag/v0.56) · [SHA-256](https://github.com/githubofWangLei/MCNP-Geometry-Studio/releases/download/v0.56/SHA256SUMS.txt) · [使用说明书 / User manuals](../manuals/) · [项目介绍](../README.zh-CN.md) · [Project overview](../README.md)
+Double-click the EXE to start. No extraction or separate Python or MCNP installation is required. Choose **语言 → English** on first launch.
+
+公开源码与图文手册对应 v0.56。The public source and illustrated manuals cover v0.56.
+
+[中文主页](../README.zh-CN.md) · [English overview](../README.md) · [中文说明书](../manuals/Manual_zh-CN.md) · [English manual](../manuals/Manual_en-US.md)
